@@ -22,7 +22,7 @@ A content-based tourist destination recommender for India, powered by **TF-IDF**
 <br/>
 
 <p align="center">
-  <img src="assets/homepage.png.png" alt="Explore India home page" width="92%"/>
+  <img src="assets/homepage.png" alt="Explore India home page" width="92%"/>
   <br/>
   <sub><b>The Explore India home page</b> – search by destination, describe your interests, or filter by state.</sub>
 </p>
