@@ -90,7 +90,7 @@ Behind the interface is a classic **content-based recommendation system**. Every
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="assets/similar-destinations.png.png" alt="Similar destinations" width="60%"/>
+      <img src="assets/similar-destinations.png" alt="Similar destinations" width="60%"/>
       <br/><sub><b>Similar destinations</b><br/>One click on a card explores destinations like it.</sub>
     </td>
   </tr>
