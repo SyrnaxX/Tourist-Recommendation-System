@@ -55,8 +55,16 @@ def recommend_destination(user_input:str,top_n=5):
     query_vector = tfidf_matrix[idx]
 
   # if state_name
-  elif tourist_df['state'].str.lower().str.contains(user_input).any():
-    return tourist_df[['destination_name','state']].head(5)
+  elif tourist_df['state'].fillna('').str.strip().str.casefold().eq(user_input.strip().casefold()).any():
+
+    state_data = tourist_df[
+        tourist_df['state'].fillna('').str.strip().str.casefold()
+        == user_input.strip().casefold()
+    ]
+
+    return state_data[
+        ['destination_name', 'state', 'environment_tags']
+    ].head(top_n)
   # if input is an interset description
   else:
     cleaned_input = clean_text(user_input)
