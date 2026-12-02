@@ -298,7 +298,7 @@ Building this project covered:
 ## 👤 Author
 
 **Dheeraj**
-GitHub: [@SyrnaxX](https://github.com/SyrnaxX)
+GitHub: [@SyrnaxX](https://github.com/SyrnaxX) <br/>
 **APP URL**
 Streamlit:  [https://tourist-recommendation-system-dfxdnpgu2bhwwwpzjbwzwr.streamlit.app/]
 
