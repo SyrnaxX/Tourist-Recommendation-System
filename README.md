@@ -70,21 +70,21 @@ Behind the interface is a classic **content-based recommendation system**. Every
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/homepage.png.png" alt="Home page" width="100%"/>
+      <img src="assets/homepage.png" alt="Home page" width="100%"/>
       <br/><sub><b>Home page</b><br/>Search by name, interests or state.</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/category-exploration.png.png" alt="Category exploration" width="100%"/>
+      <img src="assets/category-exploration.png" alt="Category exploration" width="100%"/>
       <br/><sub><b>Category exploration</b><br/>Browse Mountains, Lakes, Forests, Waterfalls, Wildlife, Heritage and Deserts.</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/recommendations.png.png" alt="Recommendations" width="100%"/>
+      <img src="assets/recommendations.png" alt="Recommendations" width="100%"/>
       <br/><sub><b>Recommendations</b><br/>Destination cards ranked by relevance to your search.</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/similarity-scores.png.png" alt="Similarity scores" width="100%"/>
+      <img src="assets/similarity-scores.png" alt="Similarity scores" width="100%"/>
       <br/><sub><b>Similarity scores</b><br/>Each result shows its cosine similarity score.</sub>
     </td>
   </tr>
